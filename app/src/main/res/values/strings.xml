@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Suitmedia</string>
+    <string name="selected_user_name">Selected User Name</string>
+    <string name="user_load_error">Couldn’t load users. Replace YOUR_API_KEY with your ReqRes API key and try again.</string>
+</resources>
